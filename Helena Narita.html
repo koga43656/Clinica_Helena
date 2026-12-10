@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Helena Narita | Psicóloga Clínica em Campinas</title>
+<meta name="claude:search" content="Site de uma psicóloga clínica em Campinas com visual colorido de respingos de tinta e uma árvore, seções de áreas de atuação, como funciona a terapia, perguntas frequentes, contato por WhatsApp e mapa do consultório. Parecido com sites de psicólogos e landing pages de terapia.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Psicóloga clínica em Campinas. Terapia com acolhimento, escuta e leveza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffdf9;--bg2:#f4f8fc;--card:#ffffff;--ink:#1f3a5f;--muted:#4d6483;--red:#e53935;--yellow:#fbc02d;--green:#43a047;--lime:#8bc34a;--blue:#4aa3df;--orange:#f28c28;--brown:#6d3a22;--purple:#2b1d73;--line:#e3eaf3;--shadow:0 10px 30px rgba(31,58,95,.10);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a2c;--bg2:#15223a;--card:#1a2a46;--ink:#eaf1fb;--muted:#a9bad3;--line:#2a3d5e;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#101a2c;--bg2:#15223a;--card:#1a2a46;--ink:#eaf1fb;--muted:#a9bad3;--line:#2a3d5e;--shadow:0 10px 30px rgba(0,0,0,.35)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fredoka','Nunito',sans-serif;font-weight:500;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5.5vw,3.8rem)}h2{font-size:clamp(1.8rem,4vw,2.7rem)}h3{font-size:1.3rem}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0;position:relative}
+.eyebrow{display:inline-block;font-family:'Fredoka',sans-serif;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-family:'Fredoka',sans-serif;font-weight:500;padding:14px 28px;border-radius:999px;box-shadow:0 8px 20px rgba(229,57,53,.3);transition:transform .25s,box-shadow .25s;border:0;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 26px rgba(229,57,53,.4)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Fredoka',sans-serif;font-size:1.25rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:12px -6px 0 -2px var(--yellow),-4px 10px 0 -3px var(--blue),16px 8px 0 -4px var(--green)}
+.logo span{margin-left:14px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:3px;width:0;background:var(--orange);border-radius:3px;transition:width .3s}
+nav a:hover::after{width:100%}
+.menu{display:none;background:none;border:0;font-size:1.7rem;color:var(--ink);cursor:pointer}
+@media(max-width:860px){.menu{display:block}nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px 22px 24px;gap:16px;border-bottom:1px solid var(--line);display:none}nav ul.open{display:flex}}
+.hero{padding-top:150px;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.hero small{display:block;margin-top:20px;color:var(--muted)}
+.tree{position:relative;aspect-ratio:1/1.05;max-width:460px;width:100%;margin-left:auto}
+.tree svg{width:100%;height:100%;overflow:visible}
+.tree .trunk{fill:none;stroke:var(--brown);stroke-linecap:round;stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.2s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sp{transform-origin:center;transform-box:fill-box;animation:pop .9s cubic-bezier(.2,1.6,.4,1) both,float 7s ease-in-out infinite}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.tree{margin:10px auto 0;max-width:340px;order:-1}.hero{padding-top:110px}}
+.bgblob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.14;z-index:0;animation:float 9s ease-in-out infinite;pointer-events:none}
+.grid{display:grid;gap:22px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .3s}
+.card:hover{transform:translateY(-6px) rotate(-.4deg)}
+.card::before{content:"";position:absolute;top:-26px;right:-26px;width:90px;height:90px;border-radius:50%;background:var(--c,var(--red));opacity:.9}
+.card::after{content:"";position:absolute;top:30px;right:70px;width:18px;height:18px;border-radius:50%;background:var(--c,var(--red));opacity:.7}
+.card h3{position:relative}
+.alt{background:var(--bg2)}
+.head{max-width:640px;margin-bottom:46px}
+.head.c{margin-inline:auto;text-align:center}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:40% 60% 55% 45%/50% 40% 60% 50%;background:var(--bg2);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:var(--shadow);border:6px solid var(--card)}
+.portrait .initials{font-family:'Fredoka',sans-serif;font-size:5rem;color:var(--ink);position:relative;z-index:2}
+.portrait i{position:absolute;border-radius:50%}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.tags span{padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:700;background:var(--card);border:2px solid var(--c)}
+@media(max-width:860px){.about{grid-template-columns:1fr}.portrait{max-width:320px;margin:auto}}
+.area .num{font-family:'Fredoka',sans-serif;font-size:2.4rem;color:var(--c);line-height:1}
+.steps{counter-reset:s}
+.step{display:flex;gap:18px;align-items:flex-start;padding:20px 0;border-bottom:1px dashed var(--line)}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:46px;height:46px;border-radius:50%;background:var(--c);color:#fff;font-family:'Fredoka',sans-serif;display:grid;place-items:center;font-size:1.2rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 24px;margin-bottom:14px;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-family:'Fredoka',sans-serif;font-size:1.15rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--red);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--muted)}
+.cta-band{text-align:center;color:#fff;background:var(--purple);overflow:hidden}
+.cta-band .wrap{position:relative;z-index:2;max-width:760px}
+.cta-band .eyebrow{color:var(--yellow)}
+.cta-band p{color:#d8def5}
+.cta-band .btn{background:var(--yellow);color:var(--purple);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.cta-band .bgblob{opacity:.5}
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:stretch}
+.contact ul{list-style:none;padding:0;margin:20px 0}
+.contact li{display:flex;gap:14px;margin-bottom:16px}
+.contact li b{display:block;font-family:'Fredoka',sans-serif;font-weight:500}
+.dot{flex:none;width:14px;height:14px;border-radius:50%;margin-top:8px;background:var(--c)}
+.map{border-radius:28px;overflow:hidden;min-height:380px;border:6px solid var(--card);box-shadow:var(--shadow);background:var(--bg2);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.contact{grid-template-columns:1fr}.map{min-height:320px}}
+footer{padding:34px 0 40px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px;background:linear-gradient(90deg,var(--red) 0 16%,var(--orange) 16% 33%,var(--yellow) 33% 50%,var(--lime) 50% 66%,var(--blue) 66% 83%,var(--purple) 83%)}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);animation:pulse 2.4s infinite;text-decoration:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+/* reveal animations */
+.rv{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.l{transform:translateX(-50px)}.rv.r{transform:translateX(50px)}.rv.z{transform:scale(.88)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.tree .trunk{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#inicio"><i></i><span>Helena Narita</span></a>
+  <button class="menu" aria-label="Abrir menu" onclick="document.getElementById('m').classList.toggle('open')">☰</button>
+  <nav><ul id="m" onclick="this.classList.remove('open')">
+    <li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#areas">Áreas de atuação</a></li><li><a href="#como">Como funciona</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+  </ul></nav>
+</div></header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="bgblob" style="width:340px;height:340px;background:var(--yellow);top:90px;left:-120px"></div>
+  <div class="bgblob" style="width:260px;height:260px;background:var(--blue);bottom:40px;right:-80px;animation-delay:-3s"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Psicóloga clínica · Campinas</span>
+      <h1 class="rv d1">texto <span style="color:var(--red)">texto</span> texto.</h1>
+      <p class="lead rv d2">texto</p>
+      <div class="cta rv d3">
+        <a class="btn" href="https://wa.me/5519998564795?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">Agendar primeira sessão</a>
+        <a class="btn ghost" href="#areas">Conheça o trabalho</a>
+      </div>
+      <small class="rv d3">Atendimento presencial em Campinas · Sigilo e acolhimento</small>
+    </div>
+    <div class="tree rv z" aria-hidden="true"><svg id="tree" viewBox="0 0 400 420"></svg></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head c"><span class="eyebrow rv">Talvez você esteja vivendo isso</span><h2 class="rv d1">Nem sempre é fácil dizer o que se sente.</h2></div>
+    <div class="grid g4">
+      <div class="card rv" style="--c:var(--red)"><h3>texto</h3><p>texto</p></div>
+      <div class="card rv d1" style="--c:var(--blue)"><h3>texto</h3><p>texto</p></div>
+      <div class="card rv d2" style="--c:var(--lime)"><h3>texto</h3><p>texto</p></div>
+      <div class="card rv d3" style="--c:var(--orange)"><h3>texto</h3><p>texto</p></div>
+    </div>
+    <p class="rv" style="text-align:center;max-width:640px;margin:40px auto 0;color:var(--muted)">texto</p>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap about">
+    <div class="portrait rv l">
+      <i style="width:60%;height:60%;background:var(--yellow);top:-12%;left:-10%;opacity:.8"></i>
+      <i style="width:48%;height:48%;background:var(--blue);bottom:-8%;left:6%;opacity:.7"></i>
+      <i style="width:55%;height:55%;background:var(--red);top:8%;right:-16%;opacity:.8"></i>
+      <i style="width:30%;height:30%;background:var(--green);bottom:10%;right:6%;opacity:.8"></i>
+      <span class="initials">HN</span>
+    </div>
+    <div class="rv r">
+      <span class="eyebrow">Quem vai te acompanhar</span>
+      <h2>Helena Narita</h2>
+      <div class="tags"><span style="--c:var(--red)">Psicóloga clínica</span><span style="--c:var(--blue)">CRP </span><span style="--c:var(--lime)">Campinas · SP</span></div>
+      <p>texto</p>
+      <p>texto</p>
+      <a class="btn" href="#contato">Falar comigo</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="areas">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Áreas de atuação</span><h2>Em que posso te ajudar</h2></div>
+    <div class="grid g3">
+      <div class="card area rv" style="--c:var(--red)"><div class="num">01</div><h3>Ansiedade e estresse</h3><p>texto</p></div>
+      <div class="card area rv d1" style="--c:var(--blue)"><div class="num">02</div><h3>Relacionamentos</h3><p>texto</p></div>
+      <div class="card area rv d2" style="--c:var(--lime)"><div class="num">03</div><h3>Autoestima e autoconhecimento</h3><p>texto</p></div>
+      <div class="card area rv" style="--c:var(--orange)"><div class="num">04</div><h3>Luto e transições</h3><p>texto</p></div>
+      <div class="card area rv d1" style="--c:var(--yellow)"><div class="num">05</div><h3>Maternidade e família</h3><p>texto</p></div>
+      <div class="card area rv d2" style="--c:var(--purple)"><div class="num">06</div><h3>Desenvolvimento pessoal</h3><p>texto</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap two">
+    <div class="rv l">
+      <span class="eyebrow">Como funciona</span>
+      <h2>texto</h2>
+      <p style="color:var(--muted)">texto</p>
+      <a class="btn" href="https://wa.me/5519998564795?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">Quero começar</a>
+    </div>
+    <div class="steps rv r">
+      <div class="step" style="--c:var(--red)"><div><h3>Primeiro contato</h3><p>texto</p></div></div>
+      <div class="step" style="--c:var(--blue)"><div><h3>Primeira sessão</h3><p>texto</p></div></div>
+      <div class="step" style="--c:var(--green)"><div><h3>Processo terapêutico</h3><p>texto</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap" style="max-width:800px">
+    <div class="head c rv"><span class="eyebrow">Dúvidas comuns</span><h2>Antes de começar</h2></div>
+    <details class="rv"><summary>A terapia é para mim?</summary><p>texto</p></details>
+    <details class="rv"><summary>Como funcionam as sessões?</summary><p>texto</p></details>
+    <details class="rv"><summary>Como agendo e quais são os valores?</summary><p>texto</p></details>
+    <details class="rv"><summary>E se eu precisar faltar ou remarcar?</summary><p>texto</p></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="bgblob" style="width:300px;height:300px;background:var(--red);left:-90px;top:-60px"></div>
+  <div class="bgblob" style="width:240px;height:240px;background:var(--blue);right:-60px;bottom:-60px;animation-delay:-4s"></div>
+  <div class="wrap">
+    <span class="eyebrow rv">Dê o primeiro passo</span>
+    <h2 class="rv d1">texto</h2>
+    <p class="rv d2">texto</p>
+    <a class="btn rv d3" href="https://wa.me/5519998564795?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Contato e localização</span><h2>Venha me visitar</h2></div>
+    <div class="contact">
+      <div class="rv l">
+        <ul>
+          <li style="--c:var(--red)"><span class="dot"></span><div><b>Endereço</b>R. Odila Maia Rocha Brito, 283<br>Jardim Planalto · Campinas/SP</div></li>
+          <li style="--c:var(--green)"><span class="dot"></span><div><b>WhatsApp</b><a href="https://wa.me/5519998564795" target="_blank" rel="noopener">(19) 99856-4795</a></div></li>
+          <li style="--c:var(--blue)"><span class="dot"></span><div><b>Atendimento</b>Presencial, com hora marcada</div></li>
+        </ul>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=R.+Odila+Maia+Rocha+Brito+283+Jardim+Planalto+Campinas" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div class="map rv r">
+        <iframe title="Mapa do consultório" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+Odila+Maia+Rocha+Brito+283+Jardim+Planalto+Campinas&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Helena Narita · Psicóloga Clínica · CRP <br>R. Odila Maia Rocha Brito, 283 · Jardim Planalto · Campinas/SP<br>© 2026 Todos os direitos reservados.</div></footer>
+
+<a class="wa" href="https://wa.me/5519998564795?text=Ol%C3%A1%2C%20Helena!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.9 2.100c.1.200.1.300 0 .5l-.4.600c-.2.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l2 1c.3.100.5.200.5.300.1.200.1.800-.1 1.300z"/></svg></a>
+
+<script>
+(function(){
+  var C=['#e53935','#fbc02d','#43a047','#8bc34a','#4aa3df','#f28c28','#7a2323','#2b1d73'];
+  var NS='http://www.w3.org/2000/svg',svg=document.getElementById('tree');
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+  // tronco da árvore
+  [["M200 410 C205 330 195 270 200 210",14],["M200 290 C160 260 130 230 105 185",9],["M200 250 C240 215 275 190 300 150",9],["M200 210 C198 170 205 140 200 100",8]].forEach(function(p){
+    svg.appendChild(el('path',{d:p[0],class:'trunk',stroke:'#6d3a22','stroke-width':p[1],fill:'none'}));
+  });
+  // copa: respingos de tinta
+  var clusters=[[110,150,C[4]],[160,90,C[0]],[240,100,C[1]],[300,150,C[7]],[205,150,C[0]],[120,215,C[2]],[290,225,C[5]],[200,60,C[3]],[85,100,C[5]],[320,90,C[4]]];
+  var seed=7;function r(){seed=(seed*9301+49297)%233280;return seed/233280}
+  var i=0;
+  clusters.forEach(function(c){
+    var g=el('g',{});svg.appendChild(g);
+    var big=el('circle',{cx:c[0],cy:c[1],r:24+r()*14,fill:c[2],class:'sp'});big.style.animationDelay=(0.6+i*0.12)+'s, '+(r()*-6)+'s';g.appendChild(big);
+    for(var k=0;k<14;k++){
+      var a=r()*6.28,d=26+r()*42,s=2+r()*7;
+      var dot=el('circle',{cx:c[0]+Math.cos(a)*d,cy:c[1]+Math.sin(a)*d,r:s,fill:r()>.25?c[2]:C[Math.floor(r()*6)],class:'sp'});
+      dot.style.animationDelay=(0.9+i*0.12+k*0.04)+'s, '+(r()*-6)+'s';g.appendChild(dot);
+    }
+    i++;
+  });
+  // grama
+  for(var x=110;x<=290;x+=7){svg.appendChild(el('path',{d:'M'+x+' 412 q'+(r()*8-4)+' -'+(10+r()*16)+' '+(r()*10-5)+' -'+(16+r()*16),stroke:r()>.5?'#43a047':'#8bc34a','stroke-width':2.2,fill:'none','stroke-linecap':'round'}))}
+  // revelar ao rolar
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
